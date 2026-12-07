@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artem Galinger — MEP Design Engineer, portfolio</title>
+<meta name="description" content="Portfolio of Artem Galinger, MEP design engineer in Belgrade: plumbing, fire protection, heating and boiler plants in Revit MEP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a design engineer's portfolio, calm and exact, like a drawing set
+   IDEA the card: cool grey sheet, ink type, renders cut out on the ground, one signal blue
+   PICTURE the boiler-room Revit model, large, standing on the page ground
+   COLOUR ground #eef1f0, ink #1e2b33, soft #56646c, signal blue #1c4f8c, white sheets for drawings
+   TYPE Barlow 600 / 500 / 400 (DIN-like drawing lettering)
+   LAYOUT laptop: name and areas left, render right; phone: name, render, areas, contacts */
+:root{color-scheme:light dark;--bg:light-dark(#eef1f0,#12181b);--ink:light-dark(#1e2b33,#e4eaeb);--soft:light-dark(#56646c,#9eacb2);--acc:light-dark(#1c4f8c,#86b4ee);--line:light-dark(#d2d9d8,#2a353b);--sheet:#ffffff;--panel:light-dark(#f7f9f8,#182126)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0}
+a{color:var(--acc)}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+button,.btn{font:inherit;font-size:16px;font-weight:500;min-height:44px;padding:9px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:hover,.btn:hover{border-color:var(--soft)}
+button:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn.main{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d1418)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:'intro pic' 'rest pic';column-gap:clamp(24px,4vw,64px);align-items:start;padding-block:clamp(36px,5vw,64px) clamp(24px,3vw,40px)}
+.name{font-size:clamp(52px,7.4vw,96px);line-height:1;letter-spacing:-.02em}
+.role{font-size:clamp(24px,2.6vw,32px);color:var(--soft);font-weight:400;margin-top:10px}
+.lead{max-width:34em;margin-top:22px;font-size:18px}
+.areas{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 24px;max-width:30em}
+.areas button{width:100%;justify-content:flex-start;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0;font-size:22px;font-weight:500}
+.areas button:hover{color:var(--acc)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px}
+.facts b{display:block;font-size:34px;line-height:1.1;font-weight:600}
+.facts span{color:var(--soft);font-size:15px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.intro{grid-area:intro}.left-rest{grid-area:rest}.hero-pic{grid-area:pic;align-self:center}
+.hero-pic img{width:100%;max-width:560px;margin-left:auto;height:auto}
+.hero-pic p{color:var(--soft);font-size:14px;text-align:right;margin-top:6px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);grid-template-areas:'intro' 'pic' 'rest'}.hero-pic{margin-top:20px!important}.hero-pic img{max-width:min(340px,80vw);margin:0 auto}.hero-pic p{text-align:center}}
+</style>
+<header class="wrap top">
+  <div class="intro">
+    <h1 class="name">Artem Galinger</h1>
+    <p class="role">MEP Design Engineer</p>
+  </div>
+    <div class="left-rest">
+      <p class="lead">I design plumbing, fire water, heating and boiler plants in Revit MEP, and deliver complete drawing sets: pump stations, risers, heat substations and plant rooms. Based in Belgrade, open to remote work on EU hours, contract or full-time.</p>
+      <ul class="areas" aria-label="Show projects by area">
+        <li><button type="button" data-go="plumbing">Plumbing</button></li>
+        <li><button type="button" data-go="fire">Fire protection</button></li>
+        <li><button type="button" data-go="heating">Heating</button></li>
+        <li><button type="button" data-go="boiler">Boiler plants</button></li>
+      </ul>
+      <div class="facts">
+        <div><b>7+</b><span>years in MEP design</span></div>
+        <div><b>30+</b><span>buildings delivered</span></div>
+        <div><b>3</b><span>designers in my team</span></div>
+      </div>
+      <div class="contact">
+        <a class="btn main" href="https://www.linkedin.com/in/artem-galinger-03a0a8236">LinkedIn</a>
+        <button type="button" id="copyMail">galingerartem97@gmail.com</button>
+        <button type="button" id="copyPhone">+381 61 210 0695</button>
+        <a class="btn" id="pdf" href="Artem_Galinger_Portfolio.pdf" download>Download PDF</a>
+      </div>
+      <p id="note" role="status" aria-live="polite" style="color:var(--soft);font-size:14px;margin-top:8px;min-height:1.4em"></p>
+    </div>
+  <figure class="hero-pic" style="margin:0">
+    <img src="img/boiler.webp" width="1200" height="1545" alt="Revit model of a boiler room with two floor-standing boilers, flues, pumps, manifold and expansion vessel">
+    <p>Boiler room, production and warehouse building — Revit model</p>
+  </figure>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-block:8px}
+.bar a,.bar button{flex:none}
+.bar a{color:var(--ink);text-decoration:none;padding:10px 12px;font-weight:500}
+.bar a:hover{color:var(--acc)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sep{width:1px;height:28px;background:var(--line);flex:none;margin:0 6px}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<nav class="bar" aria-label="Sections and filters">
+  <div class="wrap">
+    <a href="#projects">Projects</a><a href="#record">Track record</a><a href="#profile">Profile</a><a href="#contact">Contact</a>
+    <span class="sep"></span>
+    <button class="chip" type="button" data-f="all" aria-pressed="true">All areas</button>
+    <button class="chip" type="button" data-f="plumbing" aria-pressed="false">Plumbing</button>
+    <button class="chip" type="button" data-f="fire" aria-pressed="false">Fire protection</button>
+    <button class="chip" type="button" data-f="heating" aria-pressed="false">Heating</button>
+    <button class="chip" type="button" data-f="boiler" aria-pressed="false">Boiler plants</button>
+  </div>
+</nav>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,48px);padding-block:clamp(32px,4vw,56px);border-bottom:1px solid var(--line)}
+.proj[hidden]{display:none}
+.where{color:var(--soft);font-size:15px}
+.proj h3{font-size:clamp(26px,2.6vw,34px);line-height:1.08;margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:14px;font-weight:500;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc)}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:18px 0 0;font-size:16px}
+dt{color:var(--soft)}dd{margin:0}
+.proj ul{margin:16px 0 0;padding-left:1.1em}
+.proj li{margin-top:4px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.shots figure{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.shots figure.wide{grid-column:1/-1}
+.shots figure.cut{background:none;border:0}
+.shots button.zoom{display:block;width:100%;padding:0;border:0;border-radius:0;min-height:0;background:none;cursor:zoom-in}
+.shots img{width:100%;height:auto}
+.shots figcaption{font-size:14px;color:#56646c;padding:8px 12px;border-top:1px solid #e3e8e7;background:#fff}
+.shots figure.cut figcaption{background:none;border:0;color:var(--soft);padding:6px 0}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.shots{grid-template-columns:minmax(0,1fr)}}
+.hint{color:var(--soft);font-size:15px;margin-top:6px}
+.sec-title{font-size:clamp(32px,3.6vw,44px);line-height:1.05}
+</style>
+<main id="projects" class="wrap band" style="padding-bottom:0">
+  <h2 class="sec-title">Projects</h2>
+  <p class="hint"><span class="clickhint">Click any drawing to open it full size. </span>Client names are withheld; drawings are shown as fragments without title blocks.</p>
+
+  <article class="proj" data-a="plumbing fire">
+    <div>
+      <p class="where">Data centre · Moscow · 2023–24</p>
+      <h3>Data centre: water supply and drainage</h3>
+      <div class="tags"><span>Plumbing</span><span>Fire protection</span></div>
+      <dl><dt>Role</dt><dd>Sole author of the full section</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Output</dt><dd>92-page set incl. specifications</dd></dl>
+      <ul>
+        <li>Conversion of an unfinished building into a multi-storey data-processing centre</li>
+        <li>Cold and hot water, fire-fighting water supply, sanitary and internal storm drainage</li>
+        <li>Booster and fire pump stations selected and modelled in 3D, coordinated with structure</li>
+        <li>Floor plans for every level, riser schematics, equipment schedules</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/cover.jpg" width="1290" height="994" loading="lazy" alt="Revit model of the booster and fire pump station"></button><figcaption>Booster and fire pump station — Revit model</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/dc1.jpg" width="1600" height="1384" loading="lazy" alt="Pump room 3D axonometric with labels"></button><figcaption>Pump room — 3D axonometric</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/dc3.jpg" width="1600" height="1636" loading="lazy" alt="Water supply riser axonometric"></button><figcaption>Risers — water supply axonometric</figcaption></figure>
+      <figure class="wide"><button class="zoom" type="button"><img src="img/dc2.jpg" width="1600" height="842" loading="lazy" alt="Server hall floor water supply plan"></button><figcaption>Server-hall floor — water supply plan</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="boiler heating">
+    <div>
+      <p class="where">Production and warehouse building · Moscow region</p>
+      <h3>Boiler room: thermal-mechanical design</h3>
+      <div class="tags"><span>Boiler plants</span><span>Heating</span></div>
+      <dl><dt>Role</dt><dd>Heat supply designer</dd><dt>Software</dt><dd>Revit MEP (3D) and calculations</dd><dt>Stage</dt><dd>Working design (RD)</dd></dl>
+      <ul>
+        <li>Two boilers with individual coaxial flue systems</li>
+        <li>Circulation pumps and distribution manifold</li>
+        <li>Membrane expansion vessel, safety valves and metering</li>
+        <li>Full thermal-mechanical layout and coordinated 3D model, documentation to SP / GOST</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="cut wide"><button class="zoom" type="button"><img src="img/boiler.webp" width="1200" height="1545" loading="lazy" alt="Boiler room Revit model" style="max-width:520px;margin:0 auto"></button><figcaption>Boiler room — Revit model (the same view as at the top)</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="boiler heating plumbing">
+    <div>
+      <p class="where">Private house</p>
+      <h3>Private house: mechanical room</h3>
+      <div class="tags"><span>Boiler plants</span><span>Heating</span><span>Plumbing</span></div>
+      <dl><dt>Role</dt><dd>Designer of all systems</dd><dt>Software</dt><dd>Revit</dd></dl>
+      <ul>
+        <li>Boiler with indirect DHW storage cylinder</li>
+        <li>Heating manifolds for radiator and underfloor circuits</li>
+        <li>Membrane expansion vessels and safety group</li>
+        <li>Domestic cold and hot water supply and distribution</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/house.jpg" width="1048" height="1077" loading="lazy" alt="Revit model of a private house plant room" style="max-width:560px;margin:0 auto"></button><figcaption>Plant room — Revit model</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="heating">
+    <div>
+      <p class="where">Podolsk, Moscow region · 2024 &nbsp;and&nbsp; Novosibirsk region · 2025</p>
+      <h3>Heating of production buildings</h3>
+      <div class="tags"><span>Heating</span></div>
+      <dl><dt>Role</dt><dd>Heating designer</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Scope</dt><dd>Heating and heat supply to AHUs</dd></dl>
+      <ul>
+        <li>Air heaters for the production hall, radiator heating of offices</li>
+        <li>Distribution manifold with balancing and differential-pressure control</li>
+        <li>Two-pipe radiator heating of a two-storey engineering block</li>
+        <li>Heat supply to air-handling units</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/ht1.jpg" width="1600" height="589" loading="lazy" alt="Heating system axonometric"></button><figcaption>Production and warehouse building, Podolsk — heating axonometric</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/ht2.jpg" width="1600" height="1339" loading="lazy" alt="Heating manifold section and 3D"></button><figcaption>Heating manifold — section and 3D</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/ht3.jpg" width="1600" height="1029" loading="lazy" alt="Heating axonometric with distribution manifold"></button><figcaption>Food plant engineering building — axonometric with manifold</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="plumbing fire heating">
+    <div>
+      <p class="where">Hotel · Saratov · 2023–25</p>
+      <h3>Hotel in a heritage building: plumbing, heating and heat substation</h3>
+      <div class="tags"><span>Plumbing</span><span>Fire protection</span><span>Heating</span></div>
+      <dl><dt>Role</dt><dd>Plumbing and heating designer</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Output</dt><dd>81-page plumbing set + heating set</dd></dl>
+      <ul>
+        <li>Services routed concealed between historic vaults, with no cutting of the protected structure</li>
+        <li>Hotel rooms, restaurant kitchen, spa with pool: water, fire water, drainage</li>
+        <li>Underfloor and radiator heating; heat substation modelled in 3D</li>
+        <li>Water balance calculation; several client revisions</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/hot1.jpg" width="1600" height="946" loading="lazy" alt="Basement services Revit 3D"></button><figcaption>Basement — water, drainage, spa with pools, pump room and heat substation</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/hot2.jpg" width="1600" height="1351" loading="lazy" alt="Heat substation Revit 3D"></button><figcaption>Heat substation — Revit 3D</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/hot3.jpg" width="1600" height="1787" loading="lazy" alt="Underfloor and radiator heating plan"></button><figcaption>Ground floor — underfloor and radiator heating</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="plumbing fire">
+    <div>
+      <p class="where">Residential · Kaluga region · 2025–26</p>
+      <h3>Multi-apartment building: water supply and drainage</h3>
+      <div class="tags"><span>Plumbing</span><span>Fire protection</span></div>
+      <dl><dt>Role</dt><dd>Sole author of the full section</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Output</dt><dd>47-page set</dd></dl>
+      <ul>
+        <li>Cold and hot water with circulation, internal fire hydrants, sanitary, storm and drainage systems</li>
+        <li>Apartment fragments at 1:40 with metering and connection details</li>
+        <li>Water metering unit and booster pump station</li>
+        <li>Modelled against the architectural Revit model; reviewer comments closed in revisions</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/res1.jpg" width="1600" height="883" loading="lazy" alt="Basement booster pump station Revit 3D"></button><figcaption>Basement — booster pump station, water inlet and mains</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/res2.jpg" width="1600" height="1575" loading="lazy" alt="Whole building water and drainage Revit 3D"></button><figcaption>Whole building — all water and drainage systems</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/res3.jpg" width="1600" height="676" loading="lazy" alt="Ground floor water and drainage plan"></button><figcaption>Ground floor, section 1 — water and drainage plan</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="plumbing">
+    <div>
+      <p class="where">Data centre · Khimki, Moscow region · 2023</p>
+      <h3>Modular data centre: water treatment and plumbing</h3>
+      <div class="tags"><span>Plumbing</span></div>
+      <dl><dt>Role</dt><dd>Plumbing designer</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Output</dt><dd>19 sheets: plans, sections, 3D</dd></dl>
+      <ul>
+        <li>Water-treatment modules: multimedia filtration, reverse osmosis, UV, dosing</li>
+        <li>Process pipework of equipment and storage tanks, supply to AHU humidifiers</li>
+        <li>Condensate and sanitary drainage, external water and sewer connections</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/mdc1.jpg" width="1600" height="1028" loading="lazy" alt="Filter block 3D axonometric"></button><figcaption>Filter block — water-treatment pipework, 3D axonometric</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="plumbing">
+    <div>
+      <p class="where">Industrial warehouse · Kurgan · 2024–25</p>
+      <h3>Warehouse for raw materials and finished goods: water supply and drainage</h3>
+      <div class="tags"><span>Plumbing</span></div>
+      <dl><dt>Role</dt><dd>Plumbing designer</dd><dt>Software</dt><dd>Revit MEP</dd><dt>Output</dt><dd>3 volumes of drawings and specifications</dd></dl>
+      <ul>
+        <li>Domestic cold and hot water with circulation, provision for future connections</li>
+        <li>Sanitary drainage, condensate from air coolers and humidifiers, sump pumps</li>
+        <li>Design changes carried through all volumes in a formal revision (03.2025)</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/wh1.jpg" width="1600" height="567" loading="lazy" alt="Cold and hot water schematic"></button><figcaption>Cold and hot water — schematic of B1, T3, T4 systems</figcaption></figure>
+      <figure class="wide"><button class="zoom" type="button"><img src="img/wh2.jpg" width="1600" height="621" loading="lazy" alt="Sanitary drainage schematic"></button><figcaption>Sanitary drainage — K1 systems incl. condensate</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" data-a="heating">
+    <div>
+      <p class="where">Calculations and automation</p>
+      <h3>Hydraulic calculations and my own Revit add-in</h3>
+      <div class="tags"><span>Heating</span></div>
+      <dl><dt>Calculations</dt><dd>31-storey residential tower, 2 sections + parking, Audytor OZC / SET, 2024</dd><dt>Add-in</dt><dd>Warm Floor, version 1.1, in use</dd></dl>
+      <ul>
+        <li>Hydraulic models of the heating systems for both residential sections and the underground parking</li>
+        <li>Balancing-valve settings and manifold selection per floor</li>
+        <li>Warm Floor lays out underfloor heating loops in rooms or drawn areas, respecting keep-out and edge zones</li>
+        <li>Heat output and hydraulic check per loop to EN 1264, report export</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure class="wide"><button class="zoom" type="button"><img src="img/calc1.jpg" width="1600" height="905" loading="lazy" alt="Balancing valve settings table"></button><figcaption>Balancing-valve settings — output of the hydraulic calculation</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/calc2.jpg" width="881" height="717" loading="lazy" alt="Underfloor heating loops laid out in a Revit plan"></button><figcaption>Warm Floor — loops laid automatically in a Revit plan</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="img/calc3.jpg" width="1600" height="1013" loading="lazy" alt="Warm Floor calculation window"></button><figcaption>Warm Floor — calculation output per loop</figcaption></figure>
+    </div>
+  </article>
+  <p id="empty" class="hint" hidden style="padding-block:32px">No projects in this area.</p>
+</main>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;margin-top:20px;font-size:16px}
+.tbl th{text-align:left;font-weight:500;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px 8px 0}
+.tbl td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}
+.tbl td:last-child,.tbl th:last-child{text-align:right;white-space:nowrap;padding-right:0}
+.tbl tr.hl td:first-child{font-weight:600}
+@media(max-width:640px){.tbl thead{display:none}.tbl tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-block:10px;border-bottom:1px solid var(--line)}.tbl td{border:0;padding:1px 0}.tbl td:nth-child(1){grid-column:1}.tbl td:nth-child(2),.tbl td:nth-child(3){grid-column:1;color:var(--soft);font-size:15px}.tbl td:last-child{grid-column:2;grid-row:1}}
+</style>
+<section id="record" class="wrap band">
+  <h2 class="sec-title">Track record</h2>
+  <p class="hint">Selected projects. Bold rows are shown above.</p>
+  <table class="tbl">
+    <thead><tr><th>Building</th><th>Location</th><th>Discipline</th><th>Year</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</section>
+
+<style>
+.prof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:24px}
+.prof h3{font-size:22px;padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.prof ul{list-style:none;margin:10px 0 0;padding:0}
+.prof li{padding:8px 0;border-bottom:1px solid var(--line)}
+.prof li span{display:block;color:var(--soft);font-size:15px}
+@media(max-width:860px){.prof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="profile" class="wrap band" style="padding-top:0">
+  <h2 class="sec-title">Profile</h2>
+  <p class="lead" style="margin-top:12px">Lead plumbing engineer who models everything in Revit. I lead the water supply and drainage discipline at an engineering company, manage a team of three designers and deliver Revit models with full construction documentation.</p>
+  <div class="prof">
+    <div>
+      <h3>Experience</h3>
+      <ul>
+        <li>Lead Plumbing Engineer<span>Engineering company · discipline lead, team of 3</span></li>
+        <li>Pre-Sales Support Engineer<span>DAB Pumps · pump selection and technical support</span></li>
+        <li>MEP Design Engineer<span>Freelance · plumbing and heating design</span></li>
+        <li>Heating Systems Engineer<span>Site work · commissioning and operation</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>What I do</h3>
+      <ul>
+        <li>Cold and hot water with circulation, fire-fighting water, sanitary, storm and condensate drainage</li>
+        <li>Heating, heat substations, boiler rooms and underfloor heating</li>
+        <li>Hydraulic calculations and selection of booster and fire pump stations, metering units</li>
+        <li>Revit MEP models, clash detection in Navisworks, coordination with architecture and structure</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Education, tools, languages</h3>
+      <ul>
+        <li>Master's, Heat and Gas Supply and Ventilation<span>2023–2025</span></li>
+        <li>Bachelor's, Water Supply and Sewerage<span>2015–2019, Don State Technical University</span></li>
+        <li>Revit MEP, Navisworks, AutoCAD, Audytor OZC / SET<span>plus pump-selection software and Python / Dynamo automation</span></li>
+        <li>Russian, native · English, B2<span>Trained to SP / SNiP, working to EN standards</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.foot h2{font-size:clamp(32px,3.6vw,44px);line-height:1.05}
+.foot p{opacity:.85;margin-top:12px;max-width:32em}
+.foot dl{grid-template-columns:max-content minmax(0,1fr);font-size:18px;margin:0}
+.foot dt{color:inherit;opacity:.7}
+.foot a{color:inherit}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact" class="foot band">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk about your project</h2>
+      <p>Plumbing, fire water, heating and boiler plant design in Revit MEP, from concept to detailed design. Remote on EU (CET) hours or on site in Belgrade.</p>
+    </div>
+    <dl>
+      <dt>Email</dt><dd>galingerartem97@gmail.com</dd>
+      <dt>Phone</dt><dd>+381 61 210 0695</dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/artem-galinger-03a0a8236">linkedin.com/in/artem-galinger-03a0a8236</a></dd>
+    </dl>
+  </div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:20;background:rgba(10,14,16,.92);display:flex;align-items:center;justify-content:center;padding:56px 12px 12px}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:100%;background:#fff;object-fit:contain}
+.lb button{position:absolute;top:8px;right:8px;background:#fff;color:#1e2b33;border:0}
+@media print{.bar,#pdf,#note,.lb,.clickhint{display:none!important}.contact button{border-color:#d2d9d8}.proj{break-inside:avoid-page}body{background:#fff}}
+</style>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Drawing full size"><button type="button" id="lbClose">Close</button><img id="lbImg" alt=""></div>
+
+<script>
+{
+const rec=[
+ ['Data centre (conversion of unfinished building)','Moscow','Plumbing, drainage, fire water','2023–24',1],
+ ['Modular data centre — water treatment','Khimki, Moscow region','Plumbing and process water','2023',1],
+ ['Multi-apartment residential building','Kaluga region','Plumbing, drainage, fire water','2025–26',1],
+ ['Warehouse for raw materials and finished goods','Kurgan','Plumbing and drainage','2024–25',1],
+ ['Production and warehouse building','Podolsk, Moscow region','Heating and heat supply','2024',1],
+ ['Engineering building of a food plant','Novosibirsk region','Heating and heat supply','2025',1],
+ ['Hotel in a listed heritage building','Saratov','Plumbing, heating, heat substation','2023–25',1],
+ ['31-storey residential tower with parking','Russia','Heating hydraulics','2024',1],
+ ['Student dormitory (refurbishment)','Russia','Plumbing and drainage','2024',0],
+ ['Kindergarten','Timashevsk','Plumbing and drainage','2026',0],
+ ['Hotel','Moscow','Heating','2026',0],
+ ['Bank office','Moscow','Plumbing and drainage','2025',0],
+ ['Innovation centre building — roof works','Moscow','Heating and ventilation','2024',0],
+ ['Pharmaceutical production building','Bryansk region','Heat supply','2025',0],
+ ['Public administration building','Perm','Heating','2026',0],
+ ['Food processing plant','Russia','Plumbing, heating','2023',0]
+];
+document.getElementById('rows').innerHTML=rec.map(r=>`<tr class="${r[4]?'hl':''}"><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+
+const chips=[...document.querySelectorAll('.chip')];
+const projs=[...document.querySelectorAll('.proj')];
+const empty=document.getElementById('empty');
+const filter=f=>{
+  chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.f===f)));
+  let n=0;
+  projs.forEach(p=>{const on=f==='all'||p.dataset.a.split(' ').includes(f);p.hidden=!on;if(on)n++;});
+  empty.hidden=n>0;
+};
+chips.forEach(c=>c.addEventListener('click',()=>filter(c.dataset.f)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{filter(b.dataset.go);document.getElementById('projects').scrollIntoView({behavior:'smooth'});}));
+
+const note=document.getElementById('note');
+const copy=async(t,label)=>{try{await navigator.clipboard.writeText(t);note.textContent=label+' copied: '+t;}catch(e){note.textContent=label+': '+t;}};
+document.getElementById('copyMail').addEventListener('click',()=>copy('galingerartem97@gmail.com','Email'));
+document.getElementById('copyPhone').addEventListener('click',()=>copy('+381612100695','Phone'));
+
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
+const close=()=>{lb.hidden=true;lbImg.removeAttribute('src');};
+document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');lbImg.src=i.src;lbImg.alt=i.alt;lb.hidden=false;document.getElementById('lbClose').focus();}));
+document.getElementById('lbClose').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)close();});
+
+}
+</script>
+</body>
+</html>
